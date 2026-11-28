@@ -6,9 +6,9 @@
 
 Sort the first $N$ positive multiples of the golden ratio $\varphi=(1+\sqrt{5})/2$ by their fractional parts. Keep each multiple’s original index. Pair the first index with the last, the second with the next-to-last, and so on. If $N$ is odd, the middle index pairs with itself. **Is every paired index sum a sum of two Fibonacci numbers?**
 
-[![Animation of the sorted and folded rows. Index 402 initially pairs with 441. Adding the 1,051st multiple puts 1,051 opposite 402.](media/mirror-pair.gif)](media/the-mirror-fold.mp4)
+[![Animation of the sorted and folded rows. Index 402 initially pairs with 441. Adding the 1,051st multiple puts 1,051 opposite 402.](media/mirror-pair.gif)](https://raw.githubusercontent.com/Gh0stBlock/kimberling-h357/main/media/the-mirror-fold.mp4)
 
-[Watch the full animation (43 seconds)](media/the-mirror-fold.mp4) · [Download the 4K film (60 fps)](https://github.com/Gh0stBlock/kimberling-h357/releases/download/v1.0.0/kimberling-the-fold-4k60.mp4)
+[Full film (43 seconds, 1080p MP4)](https://raw.githubusercontent.com/Gh0stBlock/kimberling-h357/main/media/the-mirror-fold.mp4) · [Download the 4K film (60 fps)](https://github.com/Gh0stBlock/kimberling-h357/releases/download/v1.0.0/kimberling-the-fold-4k60.mp4)
 
 | Multiples | Mirror ranks | Paired indices | Sum |
 | ---: | :--- | :--- | :--- |
